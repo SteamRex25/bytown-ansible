@@ -1,0 +1,3 @@
+Q1: Idempotence is the effect of having certain operations apply multiple times has it apply once. the output that proves this lab is idpotent is the site.yml calls
+Q2: Ping failed before the raw bootstrap command because nothing was truly running
+Q3: It did not run as it was told to skip by the script
